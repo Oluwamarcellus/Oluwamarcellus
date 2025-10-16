@@ -1,5 +1,5 @@
 # 💫 About Me:
-I’m Five20Tech, a talented and passionate software developer with insatiable appetite for programming concepts and skills  
+I am Ayowale[ Five20Tech ], a talented and passionate software developer with insatiable appetite for programming concepts and skills  
 
 
 ## 🌐 Socials:
